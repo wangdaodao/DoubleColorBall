@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-15T21:12:53+08:00",
+  "updatedAt": "2026-12-17T07:21:06+08:00",
   "startYear": 2003,
   "endYear": 2026,
-  "totalCount": 3540,
+  "totalCount": 3541,
   "years": [
     {
       "year": 2003,
@@ -121,8 +121,8 @@
     },
     {
       "year": 2026,
-      "count": 143,
-      "latestIssue": "2026143"
+      "count": 144,
+      "latestIssue": "2026144"
     }
   ]
 }
